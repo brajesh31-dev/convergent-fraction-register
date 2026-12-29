@@ -1,0 +1,43 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Convergent Fraction Register — exact rational convergents</title>
+<meta name="description" content="Explore finite continued fractions and exact prefix convergents for bounded rational numbers.">
+<link rel="canonical" href="https://brajesh31-dev.github.io/convergent-fraction-register/"><link rel="stylesheet" href="./style.css">
+<link rel="icon" href="./art/register.svg"></head>
+<body><a class="skip" href="#bench">Skip to fraction bench</a>
+<header><span>CONVERGENT / FRACTION REGISTER</span><span>NUMBER STUDIES · PLATE 11</span></header>
+<main><section class="intro"><div><p class="label">ONE RATIO / A FINITE NESTED EXPANSION</p>
+<h1>Follow each prefix.<br>Reach the fraction.</h1><p>Declare a bounded rational number from zero to one.
+Explore its finite regular continued fraction, exact rational prefix convergents and exact error
+from the declared target. This is symbolic mathematics, not real-data approximation.</p></div>
+<img src="./art/register.svg" alt="Original abstract series of convergent marks" width="180" height="120"></section>
+<div class="bench" id="bench"><section class="plate"><p class="label">APPLIED / CONVERGENT LADDER</p>
+<div class="plots"><figure><figcaption>Applied prefixes</figcaption>
+<svg id="graph" viewBox="0 0 320 220" role="img" aria-label="Applied rational ladder"></svg></figure>
+<figure><figcaption>Draft prefixes</figcaption>
+<svg id="draft-graph" viewBox="0 0 320 220" role="img" aria-label="Draft rational ladder"></svg></figure></div>
+<p id="applied-receipt" class="receipt"></p><p id="draft-receipt" class="receipt draft"></p>
+<label for="step">Applied prefix index <output id="step-label"></output></label>
+<input id="step" type="range" min="0" max="1" step="1" value="0">
+<p id="selected"></p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Scrollable exact convergents">
+<table><caption>Continued fraction terms, prefix ratios and absolute error</caption>
+<thead><tr><th scope="col">Index</th><th scope="col">Term</th><th scope="col">Prefix</th>
+<th scope="col">Error</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p>Horizontal position represents the exact rational value on a fixed 0–1 ruler. Each row is one prefix;
+the dashed line marks the target. The applied selected marker is square. Rational receipts remain exact;
+the SVG projection uses display coordinates.</p></section>
+<aside><p class="label">RATIONAL CONTROL / DRAFT</p>
+<label for="p">Numerator</label><input id="p" type="number" min="0" max="64" step="1" value="13">
+<label for="q">Denominator</label><input id="q" type="number" min="1" max="64" step="1" value="21">
+<div class="actions"><button id="apply">Apply</button><button id="undo">Undo</button><button id="reset">Reset</button></div>
+<p id="status" role="status"></p><p>History: <span id="history">0</span></p>
+<h2>Study ratios</h2><div id="presets" class="presets"></div>
+<p>Use integers 0≤numerator≤denominator≤64, denominator positive.
+Apply a valid distinct draft, Undo or Reset. The applied prefix range supports native arrow keys,
+Home and End; its selection does not change the rational snapshot.</p></aside></div>
+<section class="notes"><h2>Read the expansion</h2><p>Reference: <a href="https://math.mit.edu/classes/18.095/2024IAP/L5N.pdf">MIT mathematics continued fraction notes</a>.
+Repeated integer division generates the finite quotient sequence for a rational number.
+Every finite prefix is itself an exact rational, and the final prefix equals the original reduced ratio.</p></section>
+</main><footer>Independent rational arithmetic · symbolic values · no stored data</footer>
+<script type="module" src="./app.mjs"></script></body></html>
