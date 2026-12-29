@@ -41,10 +41,33 @@ flowchart TD
 
 ## Run and verify
 
-Serve site directory over HTTP; runtime has no dependencies. Node24 npm test verifies every bounded ratio via independent subtraction/backward BigInt oracle, exact errors, prefix coprimality, adjacent determinant, plot bounds, final reduction, invalid data and snapshot history. Hosted browser fixture checks actual selected marker coordinates, native range Home/ArrowRight/End, draft isolation, all presets, zero/one, invalid input and undo/reset, eight viewport-motion journeys, strict whole-page overflow, local table scroll, custom404 and no errors. These are intended gates until actual hosted evidence.
+Serve site directory over HTTP; runtime has no dependencies. Node24 npm test verifies every bounded ratio via independent subtraction/backward BigInt oracle, exact errors, prefix coprimality, adjacent determinant, plot bounds, final reduction, invalid data and snapshot history. Hosted browser fixture checks actual selected marker coordinates, native range Home/ArrowRight/End, draft isolation, all presets, zero/one, invalid input and undo/reset, eight viewport-motion journeys, strict whole-page overflow, local table scroll, custom404 and no errors. See the completed launch evidence below.
 
 ## Sources and limits
 
 MIT mathematics Peter Shor [Continued Fraction Notes](https://math.mit.edu/classes/18.095/2024IAP/L5N.pdf), factual regular continued fractions and exact rational prefix concept. All bounded examples independently derived, original source, interface and art. NASA broad independent educational inspiration only, not affiliation or entry. No copied problems, real data, private inputs, storage, external runtime, physical model or audio.
 
 [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [Support](SUPPORT.md) · [Notice](NOTICE.md). Public source availability does not grant a distribution license.
+
+## Verified launch, 2026-12-29 UTC
+
+**[Live continued-fraction register](https://brajesh31-dev.github.io/convergent-fraction-register/)**
+
+The complete original source commit `3be200f4d60778491b028a36165ba73905460a30` contains exactly 26 original files, 30,256 bytes. All paths, file modes, byte sizes and Git blob hashes matched the frozen source manifest.
+
+| Evidence | Completed result |
+| --- | --- |
+| [Pages workflow](https://github.com/brajesh31-dev/convergent-fraction-register/actions/runs/52578285166) | Three Node model tests passed; eight hosted Chromium width/motion journeys and deployment completed. |
+| [CodeQL workflow](https://github.com/brajesh31-dev/convergent-fraction-register/actions/runs/52578285101) | JS/TS and Actions analyses succeeded, with 4/4 JS, 2/2 Actions and 1/1 HTML counted; results uploaded. |
+| Source independent oracle | 2,144 bounded ratios, 8,548 prefixes, 133,600 strict assertions. |
+| Additional independent oracle | 2,144 ratios, 8,548 prefix convergents, 66,278 assertions for exact terms, fractions, reduced errors, determinants, plotted coordinates, target and boundary inputs. |
+| Live register | Actual prefix slider keyboard Home/ArrowRight, exact marker positions, draft isolation, Apply/Undo, all arithmetic presets, invalid denominator and Reset verified. |
+| Repository health | Main only, no open pull requests or issues; zero open CodeQL, Dependabot, malware and secret scanning alerts observed. |
+
+### Trace the opening rational without rounding its receipts
+
+The initial ratio 13/21 has terms [0, 1, 1, 1, 1, 1, 2]. The seven prefix rows display exact ratios 0/1, 1/1, 1/2, 2/3, 3/5, 5/8 and 13/21; the corresponding errors are 13/21, 8/21, 5/42, 1/21, 2/105, 1/168 and 0/1. The square selection marker begins on the final ratio. Press Home in the native prefix range to select index0, which moves the actual square to (20,25) and displays 0/1 with error13/21. ArrowRight selects index1, moving it to (300,48), with exact error8/21. The target line does not move, because prefix selection is display-only. Drawing coordinates approximate a continuous position in screen pixels; the receipt ratios remain exact.
+
+Selecting preset 12/18 changes the draft and shows its reduced target2/3 and terms [0,1,2]. The original applied table remains until Apply. Then the new ladder has three rows; Undo restores 13/21 and chooses its final prefix. Zero and One use a single row at x20 or x300 respectively, error0/1. The 7/16 example has [0,2,3,2] and prefixes0/1,1/2,3/7,7/16, with the final marker at x142.5. The smallest positive bounded sample 1/64 uses [0,64] and two prefix rows; final x24.375. Declaring denominator0 produces an invalid draft and disables Apply without changing the current applied ratio. Reset restores the opening ratio and zero history.
+
+All examples are bounded educational arithmetic. No real-data approximation, finance, engineering, forecasting, security, medical or navigation use is proposed. Runtime is local and has no account, persistent data, external scripts or package dependency. Source and live Pages publication do not imply a registry submission, release or license grant. See [verification details](docs/TESTING.md) for actual run and coverage records.
